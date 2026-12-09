@@ -14,7 +14,8 @@
     <meta name="theme-color" content="#0a0914">
 
     <!-- Tailwind + DaisyUI via CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="{% static 'tailwindcss.js' %}"></script>
+    <script>window.tailwind || document.write('<script src="https://cdn.tailwindcss.com"><\/script>')</script>
     <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
 
     <!-- HTMX (Local with CDN fallback) -->
