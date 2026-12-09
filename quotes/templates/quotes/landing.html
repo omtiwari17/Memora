@@ -47,7 +47,8 @@
     <link rel="shortcut icon" href="{% url 'favicon' %}">
     <link rel="manifest" href="{% static 'manifest.json' %}">
     <meta name="theme-color" content="#0b0a14">
-    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="{% static 'tailwindcss.js' %}"></script>
+    <script>window.tailwind || document.write('<script src="https://cdn.tailwindcss.com"><\/script>')</script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -140,7 +141,7 @@
             
             <!-- Logo Mark -->
             <a href="{% url 'home_root' %}" class="flex items-center gap-3.5 group">
-                <img src="{% static 'logo.svg' %}" alt="Memora Logo" class="w-10 h-10 rounded-xl group-hover:scale-105 transition-transform shadow-lg shadow-purple-500/20">
+                <img src="{% static 'logo.svg' %}" alt="Memora Logo" width="40" height="40" class="w-10 h-10 rounded-xl group-hover:scale-105 transition-transform shadow-lg shadow-purple-500/20">
                 <div class="flex flex-col justify-center">
                     <span class="text-xl font-bold bg-gradient-to-r from-white via-purple-200 to-indigo-300 bg-clip-text text-transparent leading-tight">Memora</span>
                     <span class="text-[10px] text-white/40 tracking-wider uppercase font-medium leading-tight">Personal Vault</span>
@@ -1184,7 +1185,7 @@
     <!-- FOOTER WITH DEVELOPER CREDITS -->
     <footer class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 border-t border-white/[0.06] text-center space-y-4">
         <div class="flex items-center justify-center gap-3">
-            <img src="{% static 'logo.svg' %}" alt="Memora Logo" class="w-7 h-7 rounded-lg shadow-md shadow-purple-500/20">
+            <img src="{% static 'logo.svg' %}" alt="Memora Logo" width="28" height="28" class="w-7 h-7 rounded-lg shadow-md shadow-purple-500/20">
             <span class="text-base font-bold text-white">Memora</span>
         </div>
 
